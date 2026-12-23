@@ -11,7 +11,7 @@
   <rect width="700" height="380" rx="18" fill="url(#bg)"/>
   <rect x="1" y="1" width="698" height="378" rx="17" fill="none" stroke="#38bdf8" stroke-opacity=".22"/>
   <text x="350" y="38" text-anchor="middle" fill="#e5e7eb" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="800">GitHub Trophy Board</text>
-  <text x="350" y="62" text-anchor="middle" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Generated from public GitHub stats for @NawfalRAZOUK7 - 2026-12-22 14:03 UTC</text>
+  <text x="350" y="62" text-anchor="middle" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Generated from public GitHub stats for @NawfalRAZOUK7 - 2026-12-23 13:51 UTC</text>
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
 
   <g transform="translate(24 82)">
@@ -24,7 +24,7 @@
     <rect x="24" y="49" width="16" height="4" rx="2" fill="#facc15"/>
     <text x="128" y="34" text-anchor="end" fill="#facc15" font-size="20" font-weight="800">SSS</text>
     <text x="18" y="66" fill="#e5e7eb" font-size="15" font-weight="700">Repositories</text>
-    <text x="18" y="88" fill="#38bdf8" font-size="20" font-weight="800">96</text>
+    <text x="18" y="88" fill="#38bdf8" font-size="20" font-weight="800">97</text>
     <text x="18" y="105" fill="#94a3b8" font-size="11">public repos</text>
     <rect x="18" y="112" width="109" height="4" rx="2" fill="#1e293b"/>
     <rect x="18" y="112" width="100" height="4" rx="2" fill="#38bdf8"/>
@@ -97,9 +97,9 @@
     <path d="M43 27h4c0 6-3 10-8 11" fill="none" stroke="#facc15" stroke-width="3" stroke-linecap="round"/>
     <rect x="29" y="41" width="6" height="8" rx="2" fill="#facc15"/>
     <rect x="24" y="49" width="16" height="4" rx="2" fill="#facc15"/>
-    <text x="128" y="34" text-anchor="end" fill="#facc15" font-size="20" font-weight="800">C</text>
+    <text x="128" y="34" text-anchor="end" fill="#facc15" font-size="20" font-weight="800">B</text>
     <text x="18" y="66" fill="#e5e7eb" font-size="15" font-weight="700">Active Builds</text>
-    <text x="18" y="88" fill="#38bdf8" font-size="20" font-weight="800">1</text>
+    <text x="18" y="88" fill="#38bdf8" font-size="20" font-weight="800">2</text>
     <text x="18" y="105" fill="#94a3b8" font-size="11">updated in 120 days</text>
     <rect x="18" y="112" width="109" height="4" rx="2" fill="#1e293b"/>
     <rect x="18" y="112" width="8" height="4" rx="2" fill="#38bdf8"/>
