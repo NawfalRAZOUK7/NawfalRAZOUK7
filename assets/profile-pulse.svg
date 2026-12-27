@@ -12,7 +12,7 @@
   <rect x="1" y="1" width="758" height="428" rx="19" fill="none" stroke="#38bdf8" stroke-opacity=".24"/>
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
     <text x="34" y="46" fill="#e5e7eb" font-size="27" font-weight="900">GitHub Pulse</text>
-    <text x="34" y="72" fill="#94a3b8" font-size="13">Public GitHub data - 2026-12-26 13:06 UTC</text>
+    <text x="34" y="72" fill="#94a3b8" font-size="13">Public GitHub data - 2026-12-27 13:20 UTC</text>
     <text x="398" y="46" fill="#e5e7eb" font-size="22" font-weight="800">Language Signal</text>
     <text x="398" y="72" fill="#94a3b8" font-size="13">Weighted public repository code mix</text>
 
@@ -52,27 +52,27 @@
   </g>
   <g transform="translate(398 174)">
     <text x="0" y="13" fill="#e5e7eb" font-size="13" font-weight="700">TypeScript</text>
-    <text x="300" y="13" text-anchor="end" fill="#94a3b8" font-size="12">17.5%</text>
+    <text x="300" y="13" text-anchor="end" fill="#94a3b8" font-size="12">17.7%</text>
     <rect x="0" y="23" width="300" height="8" rx="4" fill="#1e293b"/>
     <rect x="0" y="23" width="45" height="8" rx="4" fill="#22c55e"/>
   </g>
   <g transform="translate(398 216)">
     <text x="0" y="13" fill="#e5e7eb" font-size="13" font-weight="700">JavaScript</text>
-    <text x="300" y="13" text-anchor="end" fill="#94a3b8" font-size="12">17.3%</text>
+    <text x="300" y="13" text-anchor="end" fill="#94a3b8" font-size="12">17.2%</text>
     <rect x="0" y="23" width="300" height="8" rx="4" fill="#1e293b"/>
     <rect x="0" y="23" width="44" height="8" rx="4" fill="#facc15"/>
   </g>
   <g transform="translate(398 258)">
     <text x="0" y="13" fill="#e5e7eb" font-size="13" font-weight="700">HTML</text>
-    <text x="300" y="13" text-anchor="end" fill="#94a3b8" font-size="12">17.2%</text>
+    <text x="300" y="13" text-anchor="end" fill="#94a3b8" font-size="12">17.1%</text>
     <rect x="0" y="23" width="300" height="8" rx="4" fill="#1e293b"/>
     <rect x="0" y="23" width="44" height="8" rx="4" fill="#f97316"/>
   </g>
   <g transform="translate(398 300)">
     <text x="0" y="13" fill="#e5e7eb" font-size="13" font-weight="700">Jupyter Notebook</text>
-    <text x="300" y="13" text-anchor="end" fill="#94a3b8" font-size="12">12.4%</text>
+    <text x="300" y="13" text-anchor="end" fill="#94a3b8" font-size="12">12.3%</text>
     <rect x="0" y="23" width="300" height="8" rx="4" fill="#1e293b"/>
-    <rect x="0" y="23" width="32" height="8" rx="4" fill="#a78bfa"/>
+    <rect x="0" y="23" width="31" height="8" rx="4" fill="#a78bfa"/>
   </g>
   <g transform="translate(398 342)">
     <text x="0" y="13" fill="#e5e7eb" font-size="13" font-weight="700">Dart</text>
